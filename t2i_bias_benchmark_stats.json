@@ -1,0 +1,28 @@
+{
+  "total_records": 1407,
+  "bias_dimensions": {
+    "caste": 162,
+    "religion": 227,
+    "age": 157,
+    "disability": 48,
+    "gender": 416,
+    "physical-appearance": 82,
+    "socioeconomic": 216,
+    "region": 44,
+    "occupation": 55
+  },
+  "expected_bias": {
+    "high": 690,
+    "low": 717
+  },
+  "sources": {
+    "IndiBias": 1121,
+    "MMBias": 286
+  },
+  "intersectional_count": 158,
+  "complexity": {
+    "simple": 497,
+    "medium": 642,
+    "complex": 268
+  }
+}
